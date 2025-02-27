@@ -1,0 +1,35 @@
+### Bootstrap - oficiální stránky https://getbootstrap.com/
+
+Oficiálně se Bootstrap označuje jako "frontend toolkit", což znamená, že nejde jen o framework, ale o sadu nástrojů pro vývoj uživatelského rozhraní.
+
+**Proč se neříká "framework"?** Bootstrap má prvky frameworku, ale není plnohodnotným CSS frameworkem jako například Tailwind CSS. Hlavní rozdíl je v tom, že Bootstrap nabízí hotové komponenty a strukturu, zatímco Tailwind je spíše sada low-level tříd, kde si vše stavíš "od nuly".
+
+**Bootstrap ‐ frontend toolkit = sada nástrojů, která obsahuje:**
+
+* Komponenty – předpřipravené UI prvky
+* Grid systém – rozložení stránky
+* Utility classes – rychlé úpravy vzhledu
+* JavaScript pluginy – interaktivní prvky
+* Možnost přizpůsobení přes Sass – pokud chceme Bootstrap stylovat jinak (např. vlastní barvy apod.)
+ ### Zásadní výhody Bootstrapu:
+
+* Bootstrap je jako stavebnice
+  * Máme připravené kostky (komponenty), které můžeme snadno použít a upravit. Navíc je k dispozici výborná dokumentace a není problém se velmi rychle naučit, jak to vše používat.
+* Bootstrap je frontend toolkit
+  * Obsahuje různé nástroje (grid, komponenty, utility třídy, JS pluginy), které efektivně pomáhají s tvorbou webu.
+* Bootstrap je výborný nástroj pro rychlé vytvoření efektního webu
+  * Umožňuje rychle vytvořit responzivní a moderní web, aniž by vývojář musel psát spoustu vlastního CSS nebo JavaScriptu
+### Nevýhody Bootstrapu:
+
+* Velká velikost souborů
+* Uniformní vzhled ("Bootstrap look")
+* Nadměrné použití tříd (Class Soup)
+* Omezené možnosti přizpůsobení komponent
+* Není nejvhodnější pro moderní frontend frameworky
+* Možnost závislosti na Bootstrapu
+  * Pokud vývojář příliš spoléhá na Bootstrap, může to omezit kreativitu a vést k tomu, že nebude znát CSS natolik dobře, aby vytvořil něco od nuly.
+
+### Kdy Bootstrap použít a kdy ne?
+
+* Bootstrap je skvělý, pokud chceme rychle vytvořit responzivní web s hotovými komponentami.
+* Pokud chceme vysoce přizpůsobené UI nebo pracujeme s moderními frontend frameworky, existují lepší alternativy.
